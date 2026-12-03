@@ -43,4 +43,4 @@ export default defineConfig(({ mode }) => ({
     rollupOptions: mode === 'web' ? { input: { index: 'index.html', site: 'site/index.html' } } : undefined,
   },
   test: { environment: 'jsdom', include: ['tests/**/*.test.ts'], setupFiles: ['tests/setup.ts'] },
-}))
+  test: { environment: 'node', include: ['tests/**/*.test.ts'], setupFiles: ['tests/setup.ts'] },
